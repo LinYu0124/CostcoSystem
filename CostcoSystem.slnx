@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CostcoSystem/CostcoSystem.vcxproj" Id="b4c5bc2c-3f05-4bdd-9e2a-7e7edf3055de" />
+</Solution>
